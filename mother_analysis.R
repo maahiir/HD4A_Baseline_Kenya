@@ -4,7 +4,7 @@
 #######################Mother Analysis#####################
 ###########################################################
 ###########################################################
-###r
+
 
 mo<-read.csv2("C:/Users/localuser/Documents/Doktorarbeit_Bonn/Objective_II/Analysis_paperII/HD4A_Baseline_Kenya/grams_per_day_20251031_1002_mother_Kenya.csv")
 mo_week<-read.csv2("C:/Users/localuser/Documents/Doktorarbeit_Bonn/Objective_II/Analysis_paperII/HD4A_Baseline_Kenya/freq_per_week_20251108_1450_mother_kenya.csv")
